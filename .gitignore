@@ -1,0 +1,16 @@
+# Compiled binaries & objects
+*.exe
+*.o
+*.obj
+*.out
+db
+dpi_engine
+dpi_simple
+
+# Test outputs & logs
+output.pcap
+*.log
+
+# Editor & OS settings
+.vscode/
+.DS_Store
